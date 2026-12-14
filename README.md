@@ -30,5 +30,5 @@ git checkout README.md <give the hash of the git bar code from logs of the requi
 git log --topo-order --all --graph --date=local --pretty=format:'%C(green)%h%C(reset) %><(55,trunc)%s%C(red)%d%C(reset) %C(blue)[%an]%C(reset) %C(yellow)%ad%C(reset)%n'
 
 #To add SSH username
-PS D:\example_repo> git config --global user.email "divyarebeccajw@gmail.com"
-PS D:\example_repo> git config --global user.name "divyarebecca"
+PS D:\example_repo> git config --global user.email "email@gmail.com"
+PS D:\example_repo> git config --global user.name "username"
