@@ -12,5 +12,5 @@ git commit -m "Initial Commit"   -- ready to send
 git status
  git branch -M mai
  git push -u origin main -- uploading the file to main branch
- 
+git diff README.md -- shows the newly added or the modification in this file
 
