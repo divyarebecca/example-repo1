@@ -14,3 +14,8 @@ git status
  git push -u origin main -- uploading the file to main branch
 git diff README.md -- shows the newly added or the modification in this file
 
+# Clone
+Copying the specified git repo into your local machine
+
+# Fork
+Copying a desired repo of anyone into your own git repo
